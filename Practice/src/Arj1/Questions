@@ -1,0 +1,33 @@
+Java Practice Questions (Easy to Medium Level)
+
+1. Binding (Early & Late Binding)
+
+Q1. Write a program to demonstrate early binding using method overloading in a Calculator class.
+Q2. Write a program to demonstrate late binding using method overriding between a Parent and Child class.
+
+
+2. Constructor (Default & Parameterized)
+Q1. Create a class Book with a default constructor that prints "Book created". Create an object to test it.
+Q2. Create a class Car with a parameterized constructor that takes brand and year as arguments and prints them
+
+
+
+3. Getter and Setter
+Q1. Create a class Student with a private field name. Write getter and setter methods for it, and test them in main
+Q2. Create a class Account with a private field balance. Write getBalance() and setBalance(int amount) methods
+
+
+4. Static Keyword
+Q1. Create a class School with a static variable schoolName. Set it once, and show that all Student objects share
+Q2. Write a class MathUtil with a static method square(int n) that returns the square of a number. Call it without c
+
+
+
+5. Using Class / Interface / Abstract Class as Datatype
+Q1. Create an interface Shape with method draw(). Implement it in classes Circle and Square. In main(), declare
+Q2. Create an abstract class Animal with an abstract method sound(). Implement it in classes Dog and Cat. Use
+
+
+6. Mixed Questions
+Q1. Create a class Employee with private fields name and salary, along with getters and setters. Add a static var
+Q2. Create an interface Vehicle with method drive(). Implement it in Car and Bike classes. Add constructors to in
